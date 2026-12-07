@@ -1,0 +1,13 @@
+
+# Local database configuration
+db_connect.php
+
+# Environment and secrets
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
